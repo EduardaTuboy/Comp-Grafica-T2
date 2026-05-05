@@ -1,0 +1,14 @@
+# Blender 4.0.2 MTL File: 'Fighter75.blend'
+# www.blender.org
+
+newmtl Fighter75
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Users/Nicu/My Drive/Blender/Blender Projects/To Sell/5/Baked Materials/Fighter75_BaseColor.jpg
+map_Ns C:/Users/Nicu/My Drive/Blender/Blender Projects/To Sell/5/Baked Materials/Fighter75_Roughness.jpg
+map_refl C:/Users/Nicu/My Drive/Blender/Blender Projects/To Sell/5/Baked Materials/Fighter75_Metalness.jpg
+map_Bump -bm 1.000000 C:/Users/Nicu/My Drive/Blender/Blender Projects/To Sell/5/Baked Materials/Fighter75_Normal.jpg
